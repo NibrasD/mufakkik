@@ -36,8 +36,9 @@ app = modal.App("mufakkik-phoneme-ctc", image=image)
 
 
 @app.cls(
-    gpu="T4",
-    scaledown_window=180,
+    cpu=4.0,
+    memory=4096,
+    scaledown_window=60,
     secrets=[modal.Secret.from_name("mufakkik-phoneme-secret")],
 )
 class MufakkikPhonemeWorker:
