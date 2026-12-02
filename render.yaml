@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: mufakkik-arabic-dyslexia-ai
+    runtime: node
+    region: frankfurt
+    plan: free
+    autoDeploy: true
+    buildCommand: npm install && npm run build
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "10000"
+      - key: MUFAKKIK_PHONEME_MODEL
+        value: MostafaMaroof/wav2vec2-arabic-phoneme-asr
+      - key: MUFAKKIK_REMOTE_PHONEME_URL
+        sync: false
+      - key: MUFAKKIK_PHONEME_SECRET
+        sync: false

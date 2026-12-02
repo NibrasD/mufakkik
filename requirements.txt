@@ -1,0 +1,8 @@
+torch>=2.2.0
+transformers>=4.45.0
+huggingface-hub>=0.25.0
+soundfile>=0.12.1
+scipy>=1.11.0
+numpy>=1.26.0
+fastapi>=0.115.0
+uvicorn>=0.32.0

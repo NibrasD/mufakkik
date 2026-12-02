@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'IBM Plex Sans Arabic', 'Readex Pro', system-ui, sans-serif;
+    background-color: #f6f8fa;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.arabic-reading-text {
+  font-family: 'Readex Pro', 'IBM Plex Sans Arabic', sans-serif;
+  font-feature-settings: "kern" 1, "liga" 1, "mark" 1, "mkmk" 1;
+}
+
+.paper-surface {
+  background: linear-gradient(180deg, #fffdf9 0%, #fcfaf4 100%);
+}
